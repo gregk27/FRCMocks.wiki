@@ -1,6 +1,6 @@
 ## Digital Input
 ### Supports
- - DitigalInput.get() &rightarrow; boolean
+ - DigitalInput.get() &rightarrow; boolean
 ### Tracks
  - State (cannot be set by robot code)
    - `true`
