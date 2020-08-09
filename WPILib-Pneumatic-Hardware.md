@@ -1,9 +1,8 @@
 ## DoubleSolenoid
 ### Supported Functions
- - DoubleSolenoid.set(Value) &rightarrow; void
- - DoubleSolenoid.get() &rightarrow; Value
+ - DoubleSolenoid.set(DoubleSolenoid.Value) &rightarrow; void
+ - DoubleSolenoid.get() &rightarrow; DoubleSolenoid.Value
 ### Tracks
- - Value
-   - `kOff`
-   - `kForward`
-   - `kReverse`
+ - **state**: Current `DoubleSolenoid.Value`
+   - Set by `set()`
+   - Read by `get()`
