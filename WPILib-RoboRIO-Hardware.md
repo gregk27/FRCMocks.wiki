@@ -2,15 +2,15 @@
 ### Supports
  - DigitalInput.get() &rightarrow; boolean
 ### Tracks
- - State (cannot be set by robot code)
-   - `true`
-   - `false`
+ - **state**: The true/false state of the input
+   - Cannot be set
+   - Read by `get()`
 
 ## DigitalOutput
 ### Supports
  - DigitalOutput.set(boolean) &rightarrow; void
  - DigitalOutput.get() &rightarrow; boolean
 ### Tracks
- - State
-   - `true`
-   - `false`
+ - **state**: The true/false state of the input
+   - Set by  `set()`
+   - Read by `get()`
