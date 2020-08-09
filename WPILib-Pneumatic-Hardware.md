@@ -4,6 +4,6 @@
  - DoubleSolenoid.get() &rightarrow; Value
 ### Tracks
  - Value
-   - kOff
-   - kForward
-   - kReverse
+   - `kOff`
+   - `kForward`
+   - `kReverse`
