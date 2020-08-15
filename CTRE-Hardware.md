@@ -33,3 +33,12 @@
  - setPID(double[]) &rightarrow; boolean: Set the PID constants, with an array of {kP, kI, kD}. Returns false if there is an invalid number of elements.
  - getPIDF(args) &rightarrow; double[]: Get the current PIDF constants, returns array of {kP, kI, kD, kF}
  - setPIDF(double[]) &rightarrow; boolean: Set the PIDF constants, with an array of {kP, kI, kD, kF}. Returns false if there is an invalid number of elements.
+
+## TalonSRX
+No additional functions
+
+## VictorSPX
+No additional functions
+
+## TalonFX
+No additional functions
